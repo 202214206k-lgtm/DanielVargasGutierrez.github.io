@@ -1,0 +1,92 @@
+.modelo-caja {
+
+    /* MARGIN */
+    margin-top: 20px;
+    margin-right: 30px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+
+    /* PADDING */
+    padding-top: 10px;
+    padding-right: 15px;
+    padding-bottom: 20px;
+    padding-left: 25px;
+
+    /* BORDER */
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+
+    /* BORDER RADIUS */
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;
+}
+
+/* ================= PORTADA ================= */
+
+header, main, footer {
+    background-color: #2a8fe2;
+    color: white;
+}
+
+/* BOTONES */
+.boton {
+    display: inline-block;
+    background-color: orange;
+    color: black;
+    text-decoration: none;
+}
+
+/* ================= EJERCICIO 1 ================= */
+
+.tarjeta {
+    min-width: 300px;
+    min-height: 150px;
+    background-color: #e2a82a;
+    color: black;
+}
+
+span {
+    color: red;
+    font-weight: bold;
+}
+
+/* ================= EJERCICIO 2 ================= */
+
+.contenido {
+    min-width: 300px;
+    min-height: 150px;
+    background-color: #2ae2a8;
+}
+
+/* ================= EJERCICIO 3 ================= */
+
+header.e3 {
+    background-color: #3498db;
+    color: white;
+}
+
+nav.e3 {
+    background-color: #f39c12;
+    color: black;
+}
+
+article.e3 {
+    background-color: #8e44ad;
+    color: white;
+}
+
+aside.e3 {
+    background-color: #e22a2a;
+    color: white;
+}
+
+footer.e3 {
+    background-color: #2c3e50;
+    color: white;
+}
+
+
